@@ -2,6 +2,8 @@ package com.luiz.matheus.All_Game_Cook.Domain;
 
 import jakarta.persistence.*;
 
+import java.util.List;
+
 @Entity
 @Table(name = "Jogos")
 public class Jogo {
@@ -13,16 +15,15 @@ public class Jogo {
     @Column(nullable = false)
     String nome;
 
-    @OneToMany
-    @JoinColumn(name = "receita_id", nullable = false)
-    private Receita receita;
+    @OneToMany(mappedBy = "jogo")
+    private List<Receita> receitas;
 
     public Jogo() {
     }
 
-    public Jogo(String nome, Receita receita) {
+    public Jogo(List<Receita> receitas, String nome) {
+        this.receitas = receitas;
         this.nome = nome;
-        this.receita = receita;
     }
 
     public Long getId() {
@@ -41,11 +42,11 @@ public class Jogo {
         this.nome = nome;
     }
 
-    public Receita getReceita() {
-        return receita;
+    public List<Receita> getReceitas() {
+        return receitas;
     }
 
-    public void setReceita(Receita receita) {
-        this.receita = receita;
+    public void setReceitas(List<Receita> receitas) {
+        this.receitas = receitas;
     }
 }
