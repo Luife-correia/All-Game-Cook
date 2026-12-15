@@ -2,7 +2,6 @@ package com.luiz.matheus.All_Game_Cook.Domain;
 
 
 import com.luiz.matheus.All_Game_Cook.Enums.Dificuldade;
-import com.luiz.matheus.All_Game_Cook.Enums.Role;
 import com.luiz.matheus.All_Game_Cook.Enums.TipoReceita;
 import jakarta.persistence.*;
 
