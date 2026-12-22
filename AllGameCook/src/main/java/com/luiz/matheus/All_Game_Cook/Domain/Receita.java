@@ -56,14 +56,13 @@ public class Receita {
     public Receita() {
     }
 
-    public Receita(String nome, Dificuldade dificuldade, TipoReceita tipoReceita, List<String> ingredientes, String imagem, String descricao, LocalDate dataCriacao, Usuario usuario, Jogo jogo) {
+    public Receita(String nome, Dificuldade dificuldade, TipoReceita tipoReceita, List<String> ingredientes, String imagem, String descricao, Usuario usuario, Jogo jogo) {
         this.nome = nome;
         this.dificuldade = dificuldade;
         this.tipoReceita = tipoReceita;
         this.ingredientes = ingredientes;
         this.imagem = imagem;
         this.descricao = descricao;
-        this.dataCriacao = dataCriacao;
         this.usuario = usuario;
         this.jogo = jogo;
     }
