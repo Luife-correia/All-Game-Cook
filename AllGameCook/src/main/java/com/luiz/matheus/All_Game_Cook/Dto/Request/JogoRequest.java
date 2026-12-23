@@ -1,10 +1,13 @@
 package com.luiz.matheus.All_Game_Cook.Dto.Request;
 
-import com.luiz.matheus.All_Game_Cook.Domain.Receita;
+import com.luiz.matheus.All_Game_Cook.Domain.Jogo;
 import jakarta.validation.constraints.NotBlank;
-
-import java.util.List;
 
 public record JogoRequest(
         @NotBlank String nome,
-        @NotBlank List<Receita> receitas) {}
+        @NotBlank String imagemUrl){
+
+    public Jogo toEntity(){
+        return new Jogo(nome, imagemUrl);
+    }
+}

@@ -15,23 +15,22 @@ public class Jogo {
     @Column(nullable = false)
     String nome;
 
+    @Column(nullable = false)
+    String imagemUrl;
+
     @OneToMany(mappedBy = "jogo")
     private List<Receita> receitas;
 
     public Jogo() {
     }
 
-    public Jogo(List<Receita> receitas, String nome) {
-        this.receitas = receitas;
+    public Jogo(String nome, String imagemUrl) {
         this.nome = nome;
+        this.imagemUrl = imagemUrl;
     }
 
     public Long getId() {
         return id;
-    }
-
-    public void setId(Long id) {
-        this.id = id;
     }
 
     public String getNome() {
@@ -49,4 +48,13 @@ public class Jogo {
     public void setReceitas(List<Receita> receitas) {
         this.receitas = receitas;
     }
+
+    public String getImagemUrl() {
+        return imagemUrl;
+    }
+
+    public void setImagemUrl(String imagemUrl) {
+        this.imagemUrl = imagemUrl;
+    }
+
 }
